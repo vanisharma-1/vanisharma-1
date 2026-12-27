@@ -1,16 +1,22 @@
-## Hi there 👋
+<div align="center">
+  <img src="Image.jpg" width="160" height="160" style="border-radius: 50%; object-fit: cover;" alt="Vani Sharma Avatar" />
+  <h1>Hi, I'm Vani Sharma 👋</h1>
+  <p><strong>B.Tech CSE (AI & ML) Student</strong> • Turning complex problems into clean, elegant solutions.</p>
+</div>
 
-<!--
-**vanisharma-1/vanisharma-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 💡 Why the Glass Origami Crane?
+The **origami crane** represents patience, precision, and creativity, while the **wireframe nodes** symbolize data structures and logic. Together, they reflect my approach to engineering: solving complex problems with clarity, calmness, and clean code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Currently Focusing On
+- **Data Structures & Algorithms** (LeetCode & problem-solving)
+- **AI & Machine Learning** concepts and hands-on projects
+- Writing maintainable, well-structured code
+
+---
+
+### 📫 Connect & Code
+- **LeetCode:**https://leetcode.com/u/vanisharma_01/
