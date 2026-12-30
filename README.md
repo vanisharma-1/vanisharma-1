@@ -1,6 +1,6 @@
 <div align="center">
   <img src="Image.png" width="160" height="160" style="border-radius: 50%; object-fit: cover;" alt="Vani Sharma Avatar" />
-  <h1>Hi, I'm Vani Sharma 👋</h1>
+  <h1>Hi, My name is Vani Sharma 👋</h1>
   <p><strong>B.Tech CSE (AI & ML) Student</strong> • Turning complex problems into clean, elegant solutions.</p>
 </div>
 
